@@ -1,0 +1,259 @@
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media(max-width:1024px){
+
+    .hero{
+
+        padding:120px 5%;
+
+    }
+
+
+    .hero h1{
+
+        font-size:45px;
+
+    }
+
+
+    .hero-right{
+
+        width:35%;
+
+    }
+
+
+    .image-box{
+
+        width:280px;
+
+        height:280px;
+
+    }
+
+
+    .about-container{
+
+        gap:30px;
+
+    }
+
+
+}
+
+
+
+/* =========================
+   MOBILE NAVBAR
+========================= */
+
+
+@media(max-width:900px){
+
+
+    .navbar{
+
+        width:90%;
+
+    }
+
+
+    .nav-menu{
+
+        position:fixed;
+
+        top:80px;
+
+        right:-100%;
+
+        width:260px;
+
+        height:100vh;
+
+        background:#0f172a;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        padding-top:50px;
+
+        transition:.4s;
+
+    }
+
+
+
+    .nav-menu.active{
+
+        right:0;
+
+    }
+
+
+
+    .hamburger{
+
+        display:block;
+
+        cursor:pointer;
+
+    }
+
+
+
+    .hero{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+    }
+
+
+
+    .hero-left{
+
+        width:100%;
+
+        margin-top:50px;
+
+    }
+
+
+
+    .hero-right{
+
+        width:100%;
+
+        display:flex;
+
+        justify-content:center;
+
+    }
+
+
+
+    .hero-buttons{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+
+
+    .about-container{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+
+
+    .about-info{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+
+@media(max-width:600px){
+
+
+
+    .section-title h2{
+
+        font-size:32px;
+
+    }
+
+
+
+    .hero h1{
+
+        font-size:38px;
+
+    }
+
+
+
+    .hero h2{
+
+        font-size:22px;
+
+    }
+
+
+
+    .hero-text{
+
+        font-size:15px;
+
+    }
+
+
+
+    .image-box{
+
+        width:220px;
+
+        height:220px;
+
+    }
+
+
+
+    .btn,
+    .btn-outline{
+
+        padding:10px 20px;
+
+        font-size:14px;
+
+    }
+
+
+
+    .skill-card{
+
+        padding:25px;
+
+    }
+
+
+
+    .project-card img{
+
+        height:180px;
+
+    }
+
+
+
+    footer{
+
+        font-size:14px;
+
+    }
+
+
+
+}
